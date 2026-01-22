@@ -1,0 +1,75 @@
+body{
+    padding:24px;
+    box-sizing: border-box;
+    margin:0;
+    width: 100vw;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:32px
+}
+
+.form-inteiro{
+    width: 30%;
+    padding: 24px;
+    box-sizing: border-box;
+    background-color: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 12px;
+}
+
+.campos{
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+}
+
+label{
+    display: block;
+    font-family: arial;
+    font-size: 16px;
+}
+input{
+    width: 120px;
+    height: 42px;
+    font-size: 36px;
+    border: 1px #a9a9a9 solid;
+    background-color: #fefefe;
+}
+button{
+    width: 160px;
+    font-size: 32px;
+    background-color: crimson;
+    color: white;
+    border: 0;
+    border-radius: 12px;
+}
+.resultado{
+    width: 60%;
+    background-color: #ececec;
+    padding: 24px;
+}
+
+h4{
+    font-family: arial;
+}
+
+.grelha{
+    display: grid;
+    grid-template-columns: repeat(10,1fr);
+    gap: 8px;
+}
+
+.grelha div{
+    background-color: coral;
+    border-color: 1px darkorange;
+    color: white;
+    font-family: arial;
+    font-size: 24px;
+    text-align: center;
+}
